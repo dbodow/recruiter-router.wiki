@@ -2,9 +2,9 @@
 1. A production README
 1. Hosting on Heroku
 1. Builder page 
-  - create custom template from user field entries
-  - Have default hero tag
-  - Field to set hero tag
+    - create custom template from user field entries
+    - Have default hero tag
+    - Field to set hero tag
 1. Manage links page
     - Generate URL for recruiter with unique hero subtitle for company
     - Select tag to render on portfolio page/ show tag that is currently being rendered on portfolio page
