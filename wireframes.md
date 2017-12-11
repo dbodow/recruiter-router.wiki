@@ -1,6 +1,6 @@
 # Wireframes
 ## Portfolio Template Builder
-![Portfolio Builder Template](docs/wireframes/PortfolioBuilderWireframe.png)
+![Portfolio Builder Template](/docs/wireframes/PortfolioBuilderWireframe.png)
 ## Link Management Page
 Users can manage which tag's content is displayed for a particular recruiter's link
 ![Tag management for a particular link](docs/wireframes/links-index.png)
