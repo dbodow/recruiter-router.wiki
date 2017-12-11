@@ -1,7 +1,7 @@
 Welcome to the wiki!
 
 # Flex Proposal: 
-## \<RecruiterRouter /\> \n putting the closing tag on your job search (Js).
+## \<RecruiterRouter /\>, putting the closing tag on your job search (Js).
 
 [RecruiterRouter Heroku]() 
 
