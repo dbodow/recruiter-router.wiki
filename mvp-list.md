@@ -1,7 +1,6 @@
 1. New account creation, login, and guest/demo login
 1. A production README
 1. Hosting on Heroku
-  ---
 1. Builder page 
     - create custom template from user field entries
     - Have default hero tag
@@ -14,5 +13,4 @@
     - Analytics display
         - Filter by tags (drop down) and companies (search)
         - Display number/time (past week, month, year) of visits and by filter conditions (selected tag and company; on default, show all companies)
----
 1. Bonus: Hash the generated profile URL 
