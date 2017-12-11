@@ -1,7 +1,7 @@
 1. New account creation, login, and guest/demo login
 1. A production README
 1. Hosting on Heroku
----
+  ---
 1. Builder page 
     - create custom template from user field entries
     - Have default hero tag
