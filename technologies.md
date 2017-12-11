@@ -1,6 +1,6 @@
 # Technologies Used
 
-\<ReactRouter /\> will be built with `MongoDB`, `Express`, `React`/`Redux`, and `Node.js` (MERN stack). In addition, `OAuth 2.0` will be incorporated to manage user authentication. We may use `Chart.js` to present analytics to users.
+\<ReactRouter /\> will be built with `MongoDB`, `Express`, `React`/`Redux`, and `Node.js` (MERN stack). In addition, `OAuth 2.0` will be incorporated to manage user authentication with Passport. We may use `Chart.js` to present analytics to users.
 
 The primary technical challenges will be:
   - Filling in custom content on the user's slice for each tag they generate.
