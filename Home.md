@@ -7,6 +7,7 @@ Flex Proposal:
 
 + [background and overview](background-and-overview)
 + [MVP list](mvp-list)
++ [technologies](technologies)
 + [schema](schema)
 + [sample state](sample-state)
 + [wireframes](wireframes)
