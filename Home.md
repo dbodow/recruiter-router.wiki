@@ -11,3 +11,5 @@ Flex Proposal:
 + [schema](schema)
 + [sample state](sample-state)
 + [wireframes](wireframes)
++ [weekend progress](weekend-progress)
++ [schedule](schedule)
