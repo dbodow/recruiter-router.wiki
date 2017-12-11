@@ -14,5 +14,5 @@
         - Filter by tags (drop down) and companies (search)
         - Display number/time (past week, month, year) of visits and by filter conditions (selected tag and company; on default, show all companies)
 1. Bonus: Hash the generated profile URL 
-1. Bonus: Add notifications on analytics navbar link
+1. Bonus: Add notifications bubble on analytics navbar link
 1. Bonus: Identify the IP address of visitors to allow for unique analytics
