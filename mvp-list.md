@@ -8,6 +8,7 @@
     - Field to set hero tag
 5. Analytics dashboard 
     - Display current tag displayed on the page
+    - Generate URL for recruiter with unique hero subtitle for company
     - Analytics display
         - Filter by tags (drop down) and companies (search)
         - Display number/time of visits and by filter conditions (selected tag and company; on default, show all companies)
