@@ -84,11 +84,10 @@
     }
   },
   "session": {
-    "currentUser": {
+    "[username]": {
       "_id": "7kJSM/MzBJI+75j8",
       "name": "James Santos",
-      "username": "jsantos88",
-      "portfolioId": "EcmTPZwWRAozdA=="
+      "username": "jsantos88"
     }
   },
   "errors": {
