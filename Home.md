@@ -4,7 +4,7 @@ Welcome to the wiki!
 
 [RecruiterRouter Heroku]() 
 
-+ [Background and Overview](background-and-overview)
++ [background and overview](background-and-overview)
 + [MVP list](mvp-list)
 + [schema](schema)
 + [sample state](sample-state)
