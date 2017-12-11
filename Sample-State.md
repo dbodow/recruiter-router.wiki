@@ -62,9 +62,9 @@
             "1": {
               skillTitle: "React",
               skillPercentage: 90
-            }
+            },
             "2": { "...": "..." },
-            "3": { "...": "..." }
+            "3": { "...": "..." },
             "4": { "...": "..." },
             skillParagraphText: "Lorem ipsum....."
           }
