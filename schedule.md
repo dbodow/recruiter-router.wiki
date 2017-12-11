@@ -53,6 +53,7 @@
 * Travel for break
 * Flexible time for inevitable unforeseen issues
 * Polish CSS
+* Bonus features
 
 ## Sunday
 * Daily progress Skype
