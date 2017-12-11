@@ -1,10 +1,10 @@
 Welcome to the wiki!
 
-# Flex Proposal: <recruiterRouter />, putting the closing tag on your job search (Js).
+# Flex Proposal: <RecruiterRouter />, putting the closing tag on your job search (Js).
 
-[recruiterRouter Heroku]() 
+[RecruiterRouter Heroku]() 
 
-+ Background and Overview
++ [Background and Overview](background-and-overview)
 + [MVP list](mvp-list)
 + [schema](schema)
 + [sample state](sample-state)
