@@ -12,6 +12,6 @@
     - Display current tag displayed on the page
     - Analytics display
         - Filter by tags (drop down) and companies (search)
-        - Display number/time of visits and by filter conditions (selected tag and company; on default, show all companies)
+        - Display number/time (past week, month, year) of visits and by filter conditions (selected tag and company; on default, show all companies)
 ---
 8. Bonus: Hash generated profile URL 
