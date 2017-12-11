@@ -7,6 +7,7 @@
 - Have default hero tag
 - Field to set hero tag
 5. Analytics dashboard 
+-
 6. Render custom portfolio
 7. 
 ---
