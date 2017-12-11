@@ -6,7 +6,7 @@
       "userId": "7kJSM/MzBJI+75j8",
       "template": {
         "_id": "KO1nIU+p9DKxGg96",
-        "templatePath": "./assets/templates/default.html"
+        "templateName": "Flex"
       },
       "staticInfo": {
         "contactSection": {
