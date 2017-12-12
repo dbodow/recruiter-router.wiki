@@ -21,56 +21,58 @@
           "zipCode": "94111"
         }
       },
-      "taggedInfo": {
-        "[:userTag1]": {
-          "heroSection": {
-            "title": "My Awesome Portfolio Page",
-            "subTitle": "Front End Developer"
-          },
-          "experienceSection": {
-            "focusDescription":
-              "This is a small blurb about me and my skills...Please hire me!",
-            "experiences": {
+      "taggedInfo": [
+        {
+          "[:userTag1]": {
+            "heroSection": {
+              "title": "My Awesome Portfolio Page",
+              "subTitle": "Front End Developer"
+            },
+            "experienceSection": {
+              "focusDescription":
+                "This is a small blurb about me and my skills...Please hire me!",
+              "experiences": {
+                "1": {
+                  "companyName": "Stanford Jazz Workshop",
+                  "companyUrl": "http://stanfordjazz.org",
+                  "jobTitle": "Administrative Assistant",
+                  "startDate": "month, year",
+                  "endDate": "month, year",
+                  "hoverTitle": "Used technology to boost office productivity",
+                  "hoverDescription":
+                    "Wrote SQL queries, created marketing copy, and posted copy for company website's front end. Better SQL queries allowed batch processing of donor mailings boosting throughput by 500%."
+                },
+                "2": { "...": "..." },
+                "3": { "...": "..." },
+                "4": { "...": "..." }
+              }
+            },
+            "projectsSection": {
               "1": {
-                "companyName": "Stanford Jazz Workshop",
-                "companyUrl": "http://stanfordjazz.org",
-                "jobTitle": "Administrative Assistant",
-                "startDate": "month, year",
-                "endDate": "month, year",
-                "hoverTitle": "Used technology to boost office productivity"
-                "hoverDescription":
-                  "Wrote SQL queries, created marketing copy, and posted copy for company website's front end. Better SQL queries allowed batch processing of donor mailings boosting throughput by 500%."
+                "projectTitle": "Abstract",
+                "projectDescription": "Blogging site based off of Medium",
+                "projectURL": "http://www.abstract-io.herokuapp.com",
+                "imageUrl":
+                  "https://raw.githubusercontent.com/ajdelossantos/Abstract/master/docs/wireframes/welcome.png",
+                "githubURL": "https://github.com/dbodow/recruiter-router/"
+              },
+              "2": { "...": "..." },
+              "3": { "...": "..." }
+            },
+            "skillsSection": {
+              "1": {
+                "skillTitle": "React",
+                "skillPercentage": 90
               },
               "2": { "...": "..." },
               "3": { "...": "..." },
-              "4": { "...": "..." }
+              "4": { "...": "..." },
+              "skillParagraphText": "Lorem ipsum....."
             }
-          },
-          "projectsSection": {
-            "1": {
-              "projectTitle": "Abstract",
-              "projectDescription": "Blogging site based off of Medium",
-              "projectURL": "http://www.abstract-io.herokuapp.com",
-              "imageUrl":
-                "https://raw.githubusercontent.com/ajdelossantos/Abstract/master/docs/wireframes/welcome.png",
-              "githubURL": "https://github.com/dbodow/recruiter-router/"
-            },
-            "2": { "...": "..." },
-            "3": { "...": "..." }
-          },
-          "skillsSection": {
-            "1": {
-              skillTitle: "React",
-              skillPercentage: 90
-            },
-            "2": { "...": "..." },
-            "3": { "...": "..." },
-            "4": { "...": "..." },
-            skillParagraphText: "Lorem ipsum....."
           }
         },
-        "[:userTag2]": { "...": "..." }
-      },
+        { "[:userTag2]": { "...": "..." } }
+      ],
       "analytics": {
         "[:link1]": {
           "_id": "4jmvs0!Y_=dyOIWx",
